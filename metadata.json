@@ -1,0 +1,6 @@
+{
+  "name": "LumaRoom",
+  "description": "Offline-first room lighting auditor, live lux & Kelvin meter, 5-point room scanner, color-clash detector, and LED bulb lumen calculator.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
